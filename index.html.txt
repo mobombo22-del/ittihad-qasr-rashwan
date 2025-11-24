@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتحاد شباب وشابات قصر رشوان</title>
+  <style>
+    body {
+      font-family: "Cairo", "Tahoma", sans-serif;
+      background-color: #eef2f3;
+      margin: 0;
+      padding: 0;
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, #0088a5, #006c82);
+      color: white;
+      padding: 35px;
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .container {
+      max-width: 950px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+    .section {
+      background: white;
+      margin: 20px 0;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-right: 6px solid #0088a5;
+    }
+    h2 {
+      margin-top: 0;
+      color: #006c82;
+      font-size: 24px;
+    }
+    ul {
+      padding-right: 22px;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .join-btn {
+      display: block;
+      width: fit-content;
+      margin: 30px auto 10px auto;
+      background-color: #0088a5;
+      color: white;
+      padding: 14px 30px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .join-btn:hover {
+      background-color: #006c82;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>منصة اتحاد شباب وشابات قصر رشوان</header>  <div class="container"><div class="section">
+  <h2>عن المنصة</h2>
+  <p>تهدف هذه المنصة إلى جمع أبناء قصر رشوان وتوابعها في كيان رقمي موحد يعمل على تطوير القرية، دعم المبادرات، وتقوية التواصل بين الأهالي والمسؤولين بشكل محترم ومنظم.</p>
+</div>
+
+<div class="section">
+  <h2>أهداف المنصة</h2>
+  <ul>
+    <li>توحيد شباب وشابات القرية في كيان واحد يخدم الجميع.</li>
+    <li>رصد مشكلات القرية ورفعها للجهات المختصة.</li>
+    <li>تنظيم مبادرات مجتمعية وخدمية مستمرة.</li>
+    <li>تسليط الضوء على الكفاءات والمهارات داخل البلد.</li>
+    <li>التواصل المباشر مع النواب والمسؤولين.</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>اللجان الأساسية</h2>
+  <ul>
+    <li>لجنة التواصل مع المسؤولين</li>
+    <li>لجنة الخدمات والمشروعات</li>
+    <li>لجنة الثقافة والتعليم</li>
+    <li>لجنة الشباب والرياضة</li>
+    <li>لجنة الدعم المجتمعي</li>
+    <li>لجنة الإعلام وإدارة المنصة</li>
+  </ul>
+</div>
+
+<div class="section">
+  <h2>الانضمام</h2>
+  <p>يمكنك التسجيل للانضمام للمنصة والمشاركة في لجانها من خلال الرابط التالي:</p>
+  <a class="join-btn" href="#">🔗 رابط الانضمام (يتم إضافته لاحقًا)</a>
+</div>
+
+  </div>  <footer>
+    © 2025 اتحاد شباب وشابات قصر رشوان – منصة رقمية لخدمة المجتمع
+  </footer></body>
+</html>
